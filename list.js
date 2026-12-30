@@ -82,11 +82,10 @@ const adiciona = () =>{
     }
 }
 
-text.addEventListener('keydown',(event) =>{
-    if(event.key === 'Enter' && !event.isComposing){
-        event.preventDefault()
-        adiciona()
-    }
-    console.log(event.key)
+const form = window.document.querySelector('#input-container form')
+
+form.addEventListener('submit', (event) => {
+    event.preventDefault()
+    adiciona()
 })
-adi.addEventListener('click',adiciona)
+
