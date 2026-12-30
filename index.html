@@ -14,8 +14,8 @@
         <div id="container-list">
             <h1>Lista de tarefas</h1>
             <div id="input-container">
-                <input type="text"id="text" placeholder="Escreva sua tarefa:">
-                <button id="adi">Adicionar</button>
+                <input type="text"id="text" placeholder="Escreva sua tarefa:" enterkeyhint="done">
+                <button type="submit" id="adi">Adicionar</button>
             </div>
         </div>
         <ul id="ul">
@@ -26,7 +26,6 @@
     <script>
     if ('serviceWorker' in navigator) {
         navigator.serviceWorker.register('sw.js').catch((error) => {
-            console.error('Falha ao registrar o Service Worker:', error);
         });
     }
 </script>
